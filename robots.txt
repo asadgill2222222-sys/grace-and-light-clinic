@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grace-and-light-clinic.vercel.app/sitemap.xml
